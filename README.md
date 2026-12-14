@@ -1,6 +1,4 @@
-Here is the raw content — select all of it and copy:
 
-```
 # News Headlines Web Scrapper
 
 A lightweight Python script that scrapes article headlines from the BBC News India section and saves them to a local text file.
