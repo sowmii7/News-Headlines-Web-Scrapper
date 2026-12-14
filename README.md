@@ -90,10 +90,7 @@ Canada and India will cut or eliminate most bilateral tariffs, Carney says
 ---
 
 ## Author
-
-[sowmii7] (https://github.com/sowmii7)
-```
-
+sowmii7 - https://github.com/sowmii7
 
 
 
